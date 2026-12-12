@@ -1,0 +1,19 @@
+{
+	"geode": "5.11.2",
+	"gd": {
+		"android": "2.2081"
+	},
+	"id": "foxy.equalium-gd",
+	"name": "Equalium GD",
+	"version": "v0.1.0",
+	"developer": "Foxy",
+	"description": "Android performance mod for Geometry Dash. v0.1.0 ships only a lightweight frame-time profiler to measure before optimizing.",
+	"settings": {
+		"enable-profiler": {
+			"type": "bool",
+			"default": true,
+			"name": "Frame-time profiler",
+			"description": "Logs a short frame-time summary (avg FPS, 1% low, spikes, update cost) every ~10 seconds of gameplay and when you leave a level. Read it in the Geode log."
+		}
+	}
+}
